@@ -1,0 +1,25 @@
+# Siri & Apple Intelligence 后端
+DOMAIN,guzzoni.apple.com,PROXY
+DOMAIN-SUFFIX,smoot.apple.com,PROXY
+DOMAIN-SUFFIX,siri.apple.com,PROXY
+DOMAIN,api-siri-prod.apple.com,PROXY
+DOMAIN,ropes.apple.com,PROXY
+DOMAIN-SUFFIX,intelligence.apple.com,PROXY
+
+# 地区资格检测 (Eligibility)
+DOMAIN,eligibility.apple.com,PROXY
+DOMAIN,gspe1-ssl.ls.apple.com,PROXY
+DOMAIN,gdf.apple.com,PROXY
+
+# Private Cloud Compute (PCC) & 中继 (Relay / Mask)
+DOMAIN-KEYWORD,apple-relay,PROXY
+DOMAIN-KEYWORD,apple-carry-relay,PROXY
+DOMAIN,cp4.cloudflare.com,PROXY
+DOMAIN,gateway.icloud.com,PROXY
+DOMAIN,mask.icloud.com,PROXY
+DOMAIN,mask-h2.icloud.com,PROXY
+DOMAIN,mask-api.icloud.com,PROXY
+DOMAIN,mask.apple-dns.net,PROXY
+DOMAIN,mask-t.apple-dns.net,PROXY
+DOMAIN,mask-api.fe.apple-dns.net,PROXY
+DOMAIN-SUFFIX,issuer.apple.com,PROXY
