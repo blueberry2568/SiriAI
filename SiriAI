@@ -1,25 +1,36 @@
-# Siri & Apple Intelligence 后端
+# Siri & Apple Intelligence 后端代理规则（Loon 格式）
+
+# 3.1 Clean Up 模型资产下载（直连放行，防卡死）
+DOMAIN,mesu.apple.com,DIRECT
+DOMAIN,updates-http.cdn-apple.com,DIRECT
+DOMAIN,appldnld.apple.com,DIRECT
+DOMAIN,gsas.apple.com,DIRECT
+
+# 3.2 核心 AI 与 Siri 推理（走美国节点）
 DOMAIN,guzzoni.apple.com,PROXY
 DOMAIN-SUFFIX,smoot.apple.com,PROXY
-DOMAIN-SUFFIX,siri.apple.com,PROXY
 DOMAIN,api-siri-prod.apple.com,PROXY
-DOMAIN,ropes.apple.com,PROXY
-DOMAIN-SUFFIX,intelligence.apple.com,PROXY
-
-# 地区资格检测 (Eligibility)
-DOMAIN,eligibility.apple.com,PROXY
+DOMAIN,seed.siri.apple.com,PROXY
+DOMAIN,wps.apple.com,PROXY
 DOMAIN,gspe1-ssl.ls.apple.com,PROXY
-DOMAIN,gdf.apple.com,PROXY
+DOMAIN-SUFFIX,ls.apple.com,PROXY
 
-# Private Cloud Compute (PCC) & 中继 (Relay / Mask)
-DOMAIN-KEYWORD,apple-relay,PROXY
-DOMAIN-KEYWORD,apple-carry-relay,PROXY
+# 3.3 Apple Relay / Private Cloud Compute 私密计算网络（精确匹配走美国节点，不被远程 Cloudflare 劫持）
+DOMAIN,apple-relay.apple.com,PROXY
+DOMAIN,apple-relay.cloudflare.com,PROXY
+DOMAIN,apple-relay.fastly-edge.com,PROXY
 DOMAIN,cp4.cloudflare.com,PROXY
-DOMAIN,gateway.icloud.com,PROXY
-DOMAIN,mask.icloud.com,PROXY
-DOMAIN,mask-h2.icloud.com,PROXY
+DOMAIN,apple-relay.mask.apple-dns.net,PROXY
 DOMAIN,mask-api.icloud.com,PROXY
-DOMAIN,mask.apple-dns.net,PROXY
-DOMAIN,mask-t.apple-dns.net,PROXY
 DOMAIN,mask-api.fe.apple-dns.net,PROXY
-DOMAIN-SUFFIX,issuer.apple.com,PROXY
+DOMAIN,mask-api.fe2.apple-dns.net,PROXY
+DOMAIN,mask-t.apple-dns.net,PROXY
+DOMAIN,mask.apple-dns.net,PROXY
+DOMAIN,apple-relay.akamaized.net,PROXY
+DOMAIN,apple-carry-relay.cloudflare.com,PROXY
+DOMAIN,gateway.icloud.com,PROXY
+DOMAIN,probe.icloud.com,PROXY
+DOMAIN,metrics.icloud.com,PROXY
+DOMAIN-SUFFIX,mask.icloud.com,PROXY
+DOMAIN-SUFFIX,mask-h2.icloud.com,PROXY
+DOMAIN-SUFFIX,apps.mastic.com,PROXY
