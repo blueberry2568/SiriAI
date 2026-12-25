@@ -1,0 +1,19 @@
+# 3.3 Apple Relay / Private Cloud Compute 私密计算网络（精确匹配走美国节点，不被远程 Cloudflare 劫持）
+DOMAIN,apple-relay.apple.com,PROXY
+DOMAIN,apple-relay.cloudflare.com,PROXY
+DOMAIN,apple-relay.fastly-edge.com,PROXY
+DOMAIN,cp4.cloudflare.com,PROXY
+DOMAIN,apple-relay.mask.apple-dns.net,PROXY
+DOMAIN,mask-api.icloud.com,PROXY
+DOMAIN,mask-api.fe.apple-dns.net,PROXY
+DOMAIN,mask-api.fe2.apple-dns.net,PROXY
+DOMAIN,mask-t.apple-dns.net,PROXY
+DOMAIN,mask.apple-dns.net,PROXY
+DOMAIN,apple-relay.akamaized.net,PROXY
+DOMAIN,apple-carry-relay.cloudflare.com,PROXY
+DOMAIN,gateway.icloud.com,PROXY
+DOMAIN,probe.icloud.com,PROXY
+DOMAIN,metrics.icloud.com,PROXY
+DOMAIN-SUFFIX,mask.icloud.com,PROXY
+DOMAIN-SUFFIX,mask-h2.icloud.com,PROXY
+DOMAIN-SUFFIX,apps.mastic.com,PROXY

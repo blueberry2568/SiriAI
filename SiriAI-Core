@@ -1,0 +1,8 @@
+# 3.2 核心 AI 与 Siri 推理（走美国节点）
+DOMAIN,guzzoni.apple.com,PROXY
+DOMAIN-SUFFIX,smoot.apple.com,PROXY
+DOMAIN,api-siri-prod.apple.com,PROXY
+DOMAIN,seed.siri.apple.com,PROXY
+DOMAIN,wps.apple.com,PROXY
+DOMAIN,gspe1-ssl.ls.apple.com,PROXY
+DOMAIN-SUFFIX,ls.apple.com,PROXY
